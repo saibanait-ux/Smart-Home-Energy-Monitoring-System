@@ -43,7 +43,28 @@ The interactive dashboard provides a software prototype with simulated electrica
 | Deployment & Architecture | System architecture, deployment checklist, and safety information |
 
 ---
+## 📸 Project Screenshots
 
+### 1. Appliance Power Consumption
+![Appliance Power Consumption](./appliance-power-consumption.png)
+
+### 2. Appliance-wise Energy Consumption
+![Appliance-wise Energy Consumption](./appliance-wise-energy-consumption.png)
+
+### 3. Current Simulated Power by Appliance
+![Current Simulated Power](./current-simulated-power-by-appliance.png)
+
+### 4. Hourly Usage Pattern
+![Hourly Usage Pattern](./hourly-usage-pattern.png)
+
+### 5. Monthly Cost Projection
+![Monthly Cost Projection](./monthly-cost-projection.png)
+
+### 6. Power Distribution
+![Power Distribution](./power-distribution.png)
+
+### 7. Dashboard Plot
+![Dashboard Plot](./plot-image.png)
 ## 📊 Dashboard Modules
 
 ### 1. Energy Overview
