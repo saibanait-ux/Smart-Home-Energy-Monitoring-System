@@ -381,6 +381,15 @@ The proposed architecture represents the intended real-world integration pathway
 - Problem Solving
 
 ---
+🚀 Live Demo
+
+Experience the Smart Home Energy Monitoring System through the live interactive dashboard:
+
+🔗 "Launch Smart Home Energy Monitoring Dashboard" (https://smart-home-energy-monitoring-system-bukgcwjerdtt9d7vjurwet.streamlit.app/)
+
+Explore appliance monitoring, household energy consumption, electricity cost analysis, intelligent insights, and simulated automation through the Streamlit application.
+
+Note: This is a software prototype with simulated readings and appliance controls. Physical IoT hardware integration is planned for future development.
 
 ## 🏁 Conclusion
 
